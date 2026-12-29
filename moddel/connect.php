@@ -1,7 +1,7 @@
 <?php
 	$host = "localhost";
 	$user = "root";
-	$password = "root";
+	$password = "";
 	$database = "fashion_mylishop";
 
 	// Create connection
@@ -9,8 +9,8 @@
 	mysqli_set_charset($conn, 'UTF8');
 
 	// Check connection
-	// if (!$conn) {
-    // 	die("Connection failed: " . mysqli_connect_error());
-	// }
-	// echo "Connected successfully";
+	if (!$conn) {
+    die("Connection failed: " . mysqli_connect_error());
+	}
+	echo "Connected successfully";
 ?>
